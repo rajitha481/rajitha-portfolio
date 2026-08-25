@@ -609,3 +609,57 @@ footer p {
     }
 
 }
+/* EXPERIENCE SECTION */
+
+#experience {
+    padding: 80px 10%;
+}
+
+.experience-container {
+    max-width: 900px;
+    margin: auto;
+}
+
+.experience-card {
+    display: flex;
+    gap: 25px;
+    align-items: flex-start;
+    background-color: #1e293b;
+    padding: 35px;
+    border-radius: 15px;
+    border: 1px solid #334155;
+    transition: 0.3s;
+}
+
+.experience-card:hover {
+    transform: translateY(-8px);
+    border-color: #38bdf8;
+}
+
+.experience-icon {
+    font-size: 45px;
+}
+
+.experience-content h3 {
+    color: white;
+    margin-bottom: 8px;
+}
+
+.experience-content h4 {
+    color: #38bdf8;
+    margin-bottom: 15px;
+}
+
+.experience-content p {
+    width: 100%;
+    margin: 0;
+    color: #cbd5e1;
+    line-height: 1.8;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .experience-card {
+        flex-direction: column;
+    }
+}
